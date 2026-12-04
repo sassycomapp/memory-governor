@@ -1,0 +1,58 @@
+{
+  "memory_id": "b8e5ac6a-0863-46dd-ac26-54b23f9db4ed",
+  "owning_project": "diag-pos-1204",
+  "agent_id": null,
+  "session_id": null,
+  "scope": {
+    "visibility": "project_local",
+    "retention": "long_term",
+    "authority": null,
+    "owning_project": "diag-pos-1204",
+    "shared_with": []
+  },
+  "memory_type": "fact",
+  "subject": null,
+  "content": {
+    "text": "Diagnostic fact 28bb93ef-9124-46ab-a094-2a569d530372: memory governor positive-path disposable candidate.",
+    "structured": null
+  },
+  "provenance": {
+    "source_type": "file",
+    "source_ref": "/tmp/opencode/diag-pos-1204/placeholder.md",
+    "writer_identity": "manual_submission",
+    "derived_from": null,
+    "policy_version": "diag-run-1204",
+    "lineage_hash": "365570061e4e583c62f864dcfd9701b5e34fc3c58031f1a5494607b76eff7e85"
+  },
+  "timestamps": {
+    "created_at": "2026-12-04T09:54:51.723463+02:00",
+    "updated_at": "2026-12-04T09:54:51.723463+02:00",
+    "valid_from": null,
+    "valid_until": null,
+    "valid_until_reason": null
+  },
+  "confidence": {
+    "score": 0.9,
+    "method": "model_based"
+  },
+  "policy": {
+    "risk_level": "low",
+    "decision_path": "auto_promote",
+    "requires_human_review": false,
+    "allowed_actions": [
+      "promote"
+    ],
+    "classification": null,
+    "recommended_action": null
+  },
+  "status": "promoted",
+  "supersedes_id": null,
+  "contradiction": null,
+  "review": null,
+  "audit": {
+    "decision_by": "governor",
+    "decision_at": null,
+    "decision_reason": "policy engine: auto_promote",
+    "reviewer": null
+  }
+}
